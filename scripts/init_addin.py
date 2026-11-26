@@ -108,7 +108,7 @@ def initialize(root=ROOT, name='MyAddin', display_name=None, description=None, r
         raise ValueError('Manifest UUID was already changed: refusing to replace it.')
     manifest['id'] = str(uuid.uuid4())
     manifest['description'] = {'': description}
-    manifest['author'] = '4FusionLab'
+    manifest['author'] = 'Pavel Kuznetsov'
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
     command_id = '4FusionLab_' + name + '_' + uuid.uuid4().hex[:12]
